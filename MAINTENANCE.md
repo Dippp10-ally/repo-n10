@@ -6,4 +6,4 @@ Document command usage examples
 
 ## Updated
 
-2026-12-11 15:54:55 UTC
+2026-12-12 15:10:05 UTC
